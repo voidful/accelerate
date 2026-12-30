@@ -44,6 +44,8 @@ limitations under the License.
 <p>Run your *raw* PyTorch training script on any kind of device
 </h3>
 
+Follow one batch through an [example training loop](examples), starting at `accelerator.prepare` and ending at the optimizer step. When porting your own loop, compare its loss on a fixed batch before changing the number of devices. The [source](src), [tests](tests) and [package metadata](setup.py) are all from this checkout.
+
 ## Easy to integrate
 
 🤗 Accelerate was created for PyTorch users who like to write the training loop of PyTorch models but are reluctant to write and maintain the boiler code needed to use multi-GPUs/TPU/fp16.
